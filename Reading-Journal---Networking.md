@@ -1,0 +1,1 @@
+server based network computer users log in to a main computer called a server where they are authenticated.
