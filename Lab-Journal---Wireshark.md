@@ -1,0 +1,1 @@
+I did not have a problem with understanding the lab. I struggled a little to find the password sent from john. Had issues opening other documents other than the correct one that your supposed to be looking in. You can use Wireshark search bar to search for specific features.
